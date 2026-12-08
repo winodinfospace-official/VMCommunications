@@ -107,6 +107,20 @@ export default function HomePage() {
         </div>
       </section>
 
+      <section className="vm-section vm-featured-video">
+        <div className="vm-container vm-video-grid">
+          <div>
+            <p className="vm-kicker">Featured video</p>
+            <h2>Vision Media on screen.</h2>
+            <p className="vm-video-copy">Explore our featured video on YouTube.</p>
+            <a className="vm-text-link dark" href="https://youtube.com/shorts/Rl1fFaESH5M?feature=share" target="_blank" rel="noopener noreferrer">Watch on YouTube</a>
+          </div>
+          <div className="vm-video-frame">
+            <iframe src="https://www.youtube-nocookie.com/embed/Rl1fFaESH5M" title="Vision Media Communications featured video" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerPolicy="strict-origin-when-cross-origin" allowFullScreen />
+          </div>
+        </div>
+      </section>
+
       <section className="vm-section vm-founders">
         <div className="vm-container">
           <div className="vm-section-head" data-reveal><div><p className="vm-kicker">The people</p><h2>Founders.</h2></div><p>Leadership combining communication, digital media and operational experience.</p></div>

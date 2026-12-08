@@ -1,3 +1,4 @@
+import Image from "next/image";
 import type { Metadata } from "next";
 import PageHero from "@/components/sections/PageHero";
 import Reveal from "@/components/ui/Reveal";
@@ -16,6 +17,13 @@ export default function ServicesPage() {
 
       <section className="bg-ivory py-24 lg:py-32">
         <div className="max-w-7xl mx-auto px-6 lg:px-10">
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 mb-16" aria-label="Visual overview of our services">
+            {[1, 2, 3, 4].map((number) => (
+              <Reveal key={number}>
+                <Image src={`/services/service-${number}.jpg`} alt={`Vision Media Communications service overview ${number}`} width={1254} height={1254} sizes="(max-width: 640px) 100vw, (max-width: 1280px) 50vw, 600px" className="w-full h-auto" />
+              </Reveal>
+            ))}
+          </div>
           <div className="grid md:grid-cols-2 gap-x-12 gap-y-16">
             {services.map((s, i) => (
               <Reveal key={s.num} delay={(i % 4) * 60}>
